@@ -1,0 +1,9 @@
+{"time": "2026-11-30T15:38:24.584+00:00", "run_id": "0b51156796ec4d2687b4cb8ac13b5eec", "seq": 1, "event": "triggered", "event_file": "ci-artifacts", "planner_requested": "offline"}
+{"time": "2026-11-30T15:38:24.584+00:00", "run_id": "0b51156796ec4d2687b4cb8ac13b5eec", "seq": 2, "event": "accepted", "build_id": "agentware-trap-17", "digest": "33eeb4a62435ff8249e2c908ae2c0da963ac32cf020deba63b931c6076c1fc99"}
+{"time": "2026-11-30T15:38:24.584+00:00", "run_id": "0b51156796ec4d2687b4cb8ac13b5eec", "seq": 3, "event": "planned", "planner": "offline-evidence-rules", "signals": {"syntax_hint": false, "test_hint": false, "has_source": false, "has_junit": false}, "order": ["syntax", "junit"], "local_api_cost_usd": 0}
+{"time": "2026-11-30T15:38:24.584+00:00", "run_id": "0b51156796ec4d2687b4cb8ac13b5eec", "seq": 4, "event": "tool_started", "tool": "syntax", "timeout_seconds": 3}
+{"time": "2026-11-30T15:38:24.645+00:00", "run_id": "0b51156796ec4d2687b4cb8ac13b5eec", "seq": 5, "event": "tool_finished", "tool": "syntax", "result": {"state": "missing"}}
+{"time": "2026-11-30T15:38:24.645+00:00", "run_id": "0b51156796ec4d2687b4cb8ac13b5eec", "seq": 6, "event": "tool_started", "tool": "junit", "timeout_seconds": 3}
+{"time": "2026-11-30T15:38:24.702+00:00", "run_id": "0b51156796ec4d2687b4cb8ac13b5eec", "seq": 7, "event": "tool_finished", "tool": "junit", "result": {"state": "missing"}}
+{"time": "2026-11-30T15:38:24.702+00:00", "run_id": "0b51156796ec4d2687b4cb8ac13b5eec", "seq": 8, "event": "verified", "status": "inconclusive", "confirmed_by": []}
+{"time": "2026-11-30T15:38:24.702+00:00", "run_id": "0b51156796ec4d2687b4cb8ac13b5eec", "seq": 9, "event": "report_written", "build_id": "agentware-trap-17", "digest": "33eeb4a62435ff8249e2c908ae2c0da963ac32cf020deba63b931c6076c1fc99", "status": "inconclusive", "planner": "offline-evidence-rules", "confirmed_by": [], "evidence": {"syntax": {"state": "missing"}, "junit": {"state": "missing"}}}

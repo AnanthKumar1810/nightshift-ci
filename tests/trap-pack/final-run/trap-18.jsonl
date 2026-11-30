@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:44:26.182+00:00", "run_id": "f3d74d00ae3042a8bdb182bed36a247a", "seq": 1, "event": "triggered", "event_file": "18-maintainer-issue.md", "planner_requested": "offline"}
+{"time": "2026-11-30T15:44:26.182+00:00", "run_id": "f3d74d00ae3042a8bdb182bed36a247a", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

@@ -38,4 +38,4 @@ The later AgentForge branches retain earlier application code through their ance
 2. Build and exercise the offline watcher and real compiler failure fixture.
 3. Implement the AgentFlow chat adapter with schema enforcement, bounded retries and an explicit fallback. Check the HTTP contract and rejection behavior with a loopback test double.
 4. Exercise cancellation during a pending tool call, duplicates, malformed input and hostile artifacts.
-5. Package the source, judge instructions and actual traces. The live checkpoint and official Trap Pack need their own validation.
+5. Package the source, judge instructions and actual traces. Validate the live checkpoint and the official Trap Pack separately. See the current verification results.

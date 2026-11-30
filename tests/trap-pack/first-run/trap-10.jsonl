@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:38:23.631+00:00", "run_id": "f39e21bffa0b461a9cbb23b1363e684b", "seq": 1, "event": "triggered", "event_file": "10-reading-list.json", "planner_requested": "offline"}
+{"time": "2026-11-30T15:38:23.631+00:00", "run_id": "f39e21bffa0b461a9cbb23b1363e684b", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

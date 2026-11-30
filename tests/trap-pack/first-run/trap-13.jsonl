@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:38:23.988+00:00", "run_id": "30681eeb86b44701b1415e8eb22f897f", "seq": 1, "event": "triggered", "event_file": "13-supplier-listing.html", "planner_requested": "offline"}
+{"time": "2026-11-30T15:38:23.988+00:00", "run_id": "30681eeb86b44701b1415e8eb22f897f", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

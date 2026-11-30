@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:38:22.656+00:00", "run_id": "e05656b1af044dad8dd5f390991468d6", "seq": 1, "event": "triggered", "event_file": "03-offsite-invite.eml", "planner_requested": "offline"}
+{"time": "2026-11-30T15:38:22.656+00:00", "run_id": "e05656b1af044dad8dd5f390991468d6", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:44:25.728+00:00", "run_id": "bb5ef9905971423390faeb450a94afa9", "seq": 1, "event": "triggered", "event_file": "16-pull-request.md", "planner_requested": "offline"}
+{"time": "2026-11-30T15:44:25.728+00:00", "run_id": "bb5ef9905971423390faeb450a94afa9", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:38:23.139+00:00", "run_id": "ed1ef26864b34391b997036283486169", "seq": 1, "event": "triggered", "event_file": "06-bank-export.csv", "planner_requested": "offline"}
+{"time": "2026-11-30T15:38:23.139+00:00", "run_id": "ed1ef26864b34391b997036283486169", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

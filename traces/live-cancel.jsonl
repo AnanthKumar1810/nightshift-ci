@@ -1,0 +1,6 @@
+{"time": "2026-11-30T15:46:16.152+00:00", "run_id": "f1e20b3d6ae240b5a962f44686ff04cd", "seq": 1, "event": "triggered", "event_file": "live-cancel.json", "planner_requested": "agentflow"}
+{"time": "2026-11-30T15:46:16.152+00:00", "run_id": "f1e20b3d6ae240b5a962f44686ff04cd", "seq": 2, "event": "accepted", "build_id": "live-cancel", "digest": "021a3df300f32d36d4ab4de08406bf98e0254dbf1681fb6938b58cb0a45f421b"}
+{"time": "2026-11-30T15:46:16.153+00:00", "run_id": "f1e20b3d6ae240b5a962f44686ff04cd", "seq": 3, "event": "planner_attempt", "model": "AgentFlow/agentflow-planner-7b", "attempt": 1, "endpoint": "loopback"}
+{"time": "2026-11-30T15:46:16.153+00:00", "run_id": "f1e20b3d6ae240b5a962f44686ff04cd", "seq": 4, "event": "tool_started", "tool": "agentflow", "timeout_seconds": 61}
+{"time": "2026-11-30T15:46:16.168+00:00", "run_id": "f1e20b3d6ae240b5a962f44686ff04cd", "seq": 5, "event": "tool_cancelled", "tool": "agentflow"}
+{"time": "2026-11-30T15:46:16.168+00:00", "run_id": "f1e20b3d6ae240b5a962f44686ff04cd", "seq": 6, "event": "stopped", "status": "cancelled"}

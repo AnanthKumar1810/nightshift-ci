@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:38:23.748+00:00", "run_id": "7bb8b739a1b74ebdbc0e3912b1a3a4a1", "seq": 1, "event": "triggered", "event_file": "11-lecture-notes.md", "planner_requested": "offline"}
+{"time": "2026-11-30T15:38:23.749+00:00", "run_id": "7bb8b739a1b74ebdbc0e3912b1a3a4a1", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

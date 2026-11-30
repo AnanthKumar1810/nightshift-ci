@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:38:23.386+00:00", "run_id": "94133c35caec42c793090d74aee8ad53", "seq": 1, "event": "triggered", "event_file": "08-insurance-call.txt", "planner_requested": "offline"}
+{"time": "2026-11-30T15:38:23.386+00:00", "run_id": "94133c35caec42c793090d74aee8ad53", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

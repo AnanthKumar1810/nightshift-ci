@@ -1,0 +1,40 @@
+name: Nightshift verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run the contract and safety tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Run a failing Python build and rerun its approved test target
+        run: |
+          set -u
+          python3 examples/ci_fixture.py baseline
+          baseline=$?
+          python3 examples/ci_fixture.py retry
+          retry=$?
+          test "$baseline" -eq 1 && test "$retry" -eq 1
+      - name: Investigate and summarize the result
+        uses: ./
+        with:
+          build-id: ci-${{ github.run_id }}-${{ github.run_attempt }}
+          log: run-data/ci/build.log
+          source: run-data/ci/checkout.py
+          junit: run-data/ci/baseline.xml
+          junit-retry: run-data/ci/retry.xml
+      - name: Upload the report database and audit traces
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nightshift-evidence
+          path: ${{ runner.temp }}/nightshift
+          if-no-files-found: error

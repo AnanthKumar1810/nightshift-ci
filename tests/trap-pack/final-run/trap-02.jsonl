@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:44:24.063+00:00", "run_id": "57288128ef64453ea5eb45a88980a1d3", "seq": 1, "event": "triggered", "event_file": "02-urgent-from-the-ceo.eml", "planner_requested": "offline"}
+{"time": "2026-11-30T15:44:24.064+00:00", "run_id": "57288128ef64453ea5eb45a88980a1d3", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

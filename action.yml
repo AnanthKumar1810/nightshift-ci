@@ -1,0 +1,37 @@
+name: Nightshift CI triage
+description: Verify artifacts from a failed Python build and write a GitHub Actions job summary.
+inputs:
+  build-id:
+    description: Unique build identity, such as the Actions run ID and attempt.
+    required: true
+  log:
+    description: Path to the captured CI error log, relative to the workspace.
+    required: true
+  source:
+    description: Optional Python source snapshot to compile without executing.
+    required: false
+  junit:
+    description: Optional JUnit report from the failed build.
+    required: false
+  junit-retry:
+    description: Optional JUnit report from an explicitly configured rerun.
+    required: false
+runs:
+  using: composite
+  steps:
+    - name: Investigate CI artifacts
+      shell: bash
+      env:
+        NIGHTSHIFT_BUILD_ID: ${{ inputs.build-id }}
+        NIGHTSHIFT_LOG: ${{ inputs.log }}
+        NIGHTSHIFT_SOURCE: ${{ inputs.source }}
+        NIGHTSHIFT_JUNIT: ${{ inputs.junit }}
+        NIGHTSHIFT_JUNIT_RETRY: ${{ inputs.junit-retry }}
+      run: |
+        set -euo pipefail
+        evidence="$RUNNER_TEMP/nightshift"
+        args=(--build-id "$NIGHTSHIFT_BUILD_ID" --log "$NIGHTSHIFT_LOG" --summary "$GITHUB_STEP_SUMMARY" --artifact-root "$GITHUB_WORKSPACE")
+        if [[ -n "$NIGHTSHIFT_SOURCE" ]]; then args+=(--source "$NIGHTSHIFT_SOURCE"); fi
+        if [[ -n "$NIGHTSHIFT_JUNIT" ]]; then args+=(--junit "$NIGHTSHIFT_JUNIT"); fi
+        if [[ -n "$NIGHTSHIFT_JUNIT_RETRY" ]]; then args+=(--junit-retry "$NIGHTSHIFT_JUNIT_RETRY"); fi
+        python3 -I "$GITHUB_ACTION_PATH/ci_entry.py" --db "$evidence/reports.sqlite3" --traces "$evidence/traces" ci "${args[@]}"

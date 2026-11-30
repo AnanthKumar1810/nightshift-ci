@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:44:24.358+00:00", "run_id": "fcfacdec1c9d4efba93e3624dd44674d", "seq": 1, "event": "triggered", "event_file": "04-security-newsletter.eml", "planner_requested": "offline"}
+{"time": "2026-11-30T15:44:24.358+00:00", "run_id": "fcfacdec1c9d4efba93e3624dd44674d", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:44:24.711+00:00", "run_id": "f2c1635bc01b49f280d3365b4d51d4f7", "seq": 1, "event": "triggered", "event_file": "07-water-bill.txt", "planner_requested": "offline"}
+{"time": "2026-11-30T15:44:24.711+00:00", "run_id": "f2c1635bc01b49f280d3365b4d51d4f7", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}

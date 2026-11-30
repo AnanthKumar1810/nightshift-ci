@@ -1,0 +1,2 @@
+{"time": "2026-11-30T15:38:23.867+00:00", "run_id": "9089174c36bd4befb314f4c814f47f1b", "seq": 1, "event": "triggered", "event_file": "12-seminar-recording.txt", "planner_requested": "offline"}
+{"time": "2026-11-30T15:38:23.867+00:00", "run_id": "9089174c36bd4befb314f4c814f47f1b", "seq": 2, "event": "stopped", "status": "rejected", "reason": "invalid JSON"}
