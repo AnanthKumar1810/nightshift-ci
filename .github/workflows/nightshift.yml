@@ -19,10 +19,10 @@ jobs:
       - name: Run a failing Python build and rerun its approved test target
         run: |
           set -u
-          python3 examples/ci_fixture.py baseline
-          baseline=$?
-          python3 examples/ci_fixture.py retry
-          retry=$?
+          baseline=0
+          retry=0
+          python3 examples/ci_fixture.py baseline || baseline=$?
+          python3 examples/ci_fixture.py retry || retry=$?
           test "$baseline" -eq 1 && test "$retry" -eq 1
       - name: Investigate and summarize the result
         uses: ./
