@@ -1,0 +1,3 @@
+{"time": "2026-11-30T15:25:07.219+00:00", "run_id": "c3b0a282214e4929a5d0e16c906e9fa6", "seq": 1, "event": "triggered", "event_file": "checkout.json", "planner_requested": "offline"}
+{"time": "2026-11-30T15:25:07.220+00:00", "run_id": "c3b0a282214e4929a5d0e16c906e9fa6", "seq": 2, "event": "accepted", "build_id": "checkout-build-1042", "digest": "df9f5a1aa7165561ef3dd6bef0083f05a706e2870b5f55360fdde5dd0fcee305"}
+{"time": "2026-11-30T15:25:07.220+00:00", "run_id": "c3b0a282214e4929a5d0e16c906e9fa6", "seq": 3, "event": "duplicate", "digest": "df9f5a1aa7165561ef3dd6bef0083f05a706e2870b5f55360fdde5dd0fcee305"}

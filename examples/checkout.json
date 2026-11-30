@@ -1,0 +1,6 @@
+{
+  "build_id": "checkout-build-1042",
+  "status": "failed",
+  "log": "  File \"checkout.py\", line 1\n    def total(items)\n                    ^\nSyntaxError: expected ':'\n",
+  "python_source": "def total(items)\n    return sum(items)\n"
+}
