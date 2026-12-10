@@ -1,5 +1,11 @@
 # Nightshift CI
 
+## Review the project
+
+**Review a CI diagnosis against two test artifacts.** Start with the included examples and validation results. Compare an initial failure with its independent rerun, then inspect whether the report marks the proposed cause confirmed, suspected or inconclusive.
+
+[Examples](examples/) · [Validation](tests/RESULTS.md) · [Architecture](AGENT.md)
+
 Nightshift takes the first pass on a failed CI build. It inspects the available evidence, records what it can verify, and publishes a report with enough detail for the next developer to act. Its Agentware track is **Developer Workflow**.
 
 ## Judge quick start
