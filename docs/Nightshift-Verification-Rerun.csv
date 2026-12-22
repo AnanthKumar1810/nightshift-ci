@@ -1,0 +1,43 @@
+case_id,input,expected,actual,source,test,run_id,notes
+G01,oracle,changed_oracle,changed_oracle,contrast.py:check / investigate,test_v2.Checks.test_guards,32d0b9c9053943e3abdbedca3800a330,F-?-
+G02,runtime,changed_runtime,changed_runtime,contrast.py:check / investigate,test_v2.Checks.test_guards,2f1ebee64ff44b94bb0152ae31b56886,F-?-
+G03,lock,changed_lock,changed_lock,contrast.py:check / investigate,test_v2.Checks.test_guards,9a9339cf496543eca860fe37a7d8356c,F-?-
+G04,clock,changed_clock,changed_clock,contrast.py:check / investigate,test_v2.Checks.test_guards,58188d6862544070a051e7336a4b8f55,F-?-
+G05,dataset,changed_dataset,changed_dataset,contrast.py:check / investigate,test_v2.Checks.test_guards,0d2d499fcd3846748518cafae2d08ac9,F-?-
+G06,seed,changed_seed,changed_seed,contrast.py:check / investigate,test_v2.Checks.test_guards,b33f53e7c2ef4b0d8d09d77698bc3333,F-?-
+G07,target,changed_target,changed_target,contrast.py:check / investigate,test_v2.Checks.test_guards,f7face4230ab4a4fb20fce4a4586cdf8,F-?-
+G08,revision,inconsistent_revision,inconsistent_revision,contrast.py:check / investigate,test_v2.Checks.test_guards,64259830e63f42fbb60d969ac1231af8,F-?-
+G09,context,inconsistent_context,inconsistent_context,contrast.py:check / investigate,test_v2.Checks.test_guards,755c81e23563408591f7c489f5dac69e,F-?-
+G10,mixed,variable_results,variable_results,contrast.py:check / investigate,test_v2.Checks.test_guards,eb33f01d7a3748f3bf0841d3c12bd028,F-?-
+G11,skip,unusable_outcome,unusable_outcome,contrast.py:check / investigate,test_v2.Checks.test_guards,e99a4c52e0f849edb1a67685c5c5e500,F-?-
+G12,timeout,unusable_outcome,unusable_outcome,contrast.py:check / investigate,test_v2.Checks.test_guards,2ebdf853900d4e4790137937da8c8bbd,F-?-
+G13,changed,changed_failure,changed_failure,contrast.py:check / investigate,test_v2.Checks.test_guards,0bd80c2b7c22488a83134657a94b313c,F-?-
+G14,single,repeat_required,repeat_required,contrast.py:check / investigate,test_v2.Checks.test_guards,0eb1300afcae46888e1f1cd1bed07571,F-?-
+G15,absent,missing_cells,missing_cells,contrast.py:check / investigate,test_v2.Checks.test_guards,0f2323746f5f46018184b141e9b770e4,FPP-
+G16,noCO,missing_CO,missing_CO,contrast.py:check / investigate,test_v2.Checks.test_guards,cb5540a6ba60439ea046da58a3c8d28f,----
+G17,pass,failure_not_reproduced,failure_not_reproduced,contrast.py:check / investigate,test_v2.Checks.test_guards,a8c9258b7f4c4611bb7a5e196fb7a478,?---
+G18,budget,budget_exhausted,budget_exhausted,contrast.py:check / investigate,test_v2.Checks.test_guards,eb1f278ab65a41a8946bd920c8a2b741,FPP-
+M01,FFFF,persistent,persistent,contrast.py:decision,test_v2.Checks.test_matrix_and_replay,e86a6a6597b44b2eb09129615d571ea9,CO CA BA BO
+M02,FFFP,base_only_relief,base_only_relief,contrast.py:decision,test_v2.Checks.test_matrix_and_replay,0bef4697922d44dd9ed731f13bd665d8,CO CA BA BO
+M03,FFPF,head_only_relief,head_only_relief,contrast.py:decision,test_v2.Checks.test_matrix_and_replay,fef3eca8954042099c351bcab63880bf,CO CA BO BA
+M04,FFPP,context_sensitive,context_sensitive,contrast.py:decision,test_v2.Checks.test_matrix_and_replay,4f7bd2be250d4cb69a61c08077be8864,CO CA BO BA
+M05,FPFF,base_original_only,base_original_only,contrast.py:decision,test_v2.Checks.test_matrix_and_replay,f2471745ef914499ae03bcb83e9924ba,CO CA BA BO
+M06,FPFP,revision_associated,revision_associated,contrast.py:decision,test_v2.Checks.test_matrix_and_replay,7f3d77df58854adbb31937125a2ecd84,CO CA BA BO
+M07,FPPF,crossover,crossover,contrast.py:decision,test_v2.Checks.test_matrix_and_replay,22e5872e9a7c4062807f723fc4b3f620,CO CA BO BA
+M08,FPPP,head_original_only,head_original_only,contrast.py:decision,test_v2.Checks.test_matrix_and_replay,e3cdaae2b8df41ad8a764390c1ce58db,CO CA BO BA
+R01,log only,0,0,engine.py:triage,test_v2.Checks.test_original_probes,d143ac15d0e04a8aba64f2343cbb2ff5,unavailable checks started
+R02,null vs missing,duplicate,duplicate,event.py:parse_event,test_v2.Checks.test_original_probes,d143ac15d0e04a8aba64f2343cbb2ff5,same run
+R03,empty vs null,report_written,report_written,event.py:digest_of,test_v2.Checks.test_original_probes,57ff4092b02d44579106c54edb552467,new input
+R04,syntax + JUnit,2,2,findings.py:profiles,test_v2.Checks.test_original_probes,4a9df13808044897b69ac8afe2d438d9,independent findings
+S01,ModuleNotFoundError,Import failure,Import failure,findings.py:profiles,test_v2.Checks.test_signal_scope,291ed04edba3496596e148f7da1de64c,hypothesis only
+S02,503 Service Unavailable,Service returned 503,Service returned 503,findings.py:profiles,test_v2.Checks.test_signal_scope,3b62c66891d944ca8dfd73f17cbc8104,hypothesis only
+S03,timed out,Timeout signal,Timeout signal,findings.py:profiles,test_v2.Checks.test_signal_scope,7086ace1c82345388f6e69f93b93d1b4,hypothesis only
+S04,exit code 137,Termination signal,Termination signal,findings.py:profiles,test_v2.Checks.test_signal_scope,f9f86cad3cb64eb8b67e4a6023e5ef5d,hypothesis only
+S05,missing setting,Configuration signal,Configuration signal,findings.py:profiles,test_v2.Checks.test_signal_scope,a924434791544f1f8118335d4dda7281,hypothesis only
+R05,log and name sentinel,absent,absent,worker.py:public_label,test_v2.Checks.test_untrusted_artifacts,d08914bad3384602994af23633c939ac,stdout / trace / SQLite / HTML
+J01,duplicate,1,1,worker.py:inspect_junit / junit,test_v2.Checks.test_xml_accounting,b2f65372fda44469989a761e91a8f1af,ambiguous_ids
+J02,25 cases,5,5,worker.py:inspect_junit / junit,test_v2.Checks.test_xml_accounting,071f523769fc4a15b1f99d5775b327b3,omitted_details
+J03,truncated,invalid,invalid,worker.py:inspect_junit / junit,test_v2.Checks.test_xml_accounting,ed3bf5b694ed453ea46ffef82b817852,state
+J04,empty,empty,empty,worker.py:inspect_junit / junit,test_v2.Checks.test_xml_accounting,b5a7ab48184545b0ac30a82a2ea769c1,state
+J05,namespace,unsupported_namespace,unsupported_namespace,worker.py:inspect_junit / junit,test_v2.Checks.test_xml_accounting,58040c8cb4cf4a0e898975c298d86b70,state
+J06,declaration,blocked,blocked,worker.py:inspect_junit / junit,test_v2.Checks.test_xml_accounting,54aa09265f3f40198171048120cfafdc,state
